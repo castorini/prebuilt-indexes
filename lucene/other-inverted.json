@@ -658,5 +658,21 @@
         "total_terms": 108550562,
         "documents": 3803656,
         "unique_terms": -1
+    },
+    {
+        "name": "wiki-ss",
+        "type": "inverted",
+        "corpus": "Wiki-SS",
+        "corpus_index": "wiki-ss",
+        "description": "Anserini Lucene inverted index of the Wiki-SS corpus text (no screenshots)",
+        "filename": "lucene-inverted.wiki-ss.20261206.0e6dd1b.tar.gz",
+        "urls": [
+            "https://huggingface.co/datasets/castorini/prebuilt-indexes-dse/resolve/main/wiki-ss/lucene-inverted.wiki-ss.20261206.0e6dd1b.tar.gz"
+        ],
+        "md5": "496e75d58a0cf46107606cda0c78805c",
+        "size": 2095617127,
+        "documents": 1267874,
+        "total_terms": 368235266,
+        "unique_terms": 2504300
     }
 ]
