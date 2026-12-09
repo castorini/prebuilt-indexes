@@ -1931,5 +1931,73 @@
         "documents": 382545,
         "total_terms": 1795238908,
         "unique_terms": 30551
+    },
+    {
+        "name": "beir-v1.0.0-bioasq.sparseup-v2",
+        "type": "impact",
+        "corpus": "BEIR: bioasq",
+        "corpus_index": "beir-v1.0.0-bioasq.flat",
+        "description": "Anserini Lucene impact index of BEIR: bioasq, encoded by SPARSEUP-v2",
+        "filename": "lucene-inverted.beir-v1.0.0-bioasq.sparseup-v2.20261209.0e6dd1.tar.gz",
+        "readme": "lucene/lucene-inverted.beir-v1.0.0-sparseup-v2.README.md",
+        "urls": [
+            "https://huggingface.co/datasets/castorini/prebuilt-indexes-beir/resolve/e3a4397c6a6495a9d2ec99a6a9a27cd85e0e2b5d/lucene-inverted/sparseup-v2/lucene-inverted.beir-v1.0.0-bioasq.sparseup-v2.20261209.0e6dd1.tar.gz"
+        ],
+        "md5": "c12c4decbeba9b1756521f47dc4d54f2",
+        "size": 7056240287,
+        "documents": 14914603,
+        "total_terms": 76346805120,
+        "unique_terms": 30914
+    },
+    {
+        "name": "beir-v1.0.0-robust04.sparseup-v2",
+        "type": "impact",
+        "corpus": "BEIR: robust04",
+        "corpus_index": "beir-v1.0.0-robust04.flat",
+        "description": "Anserini Lucene impact index of BEIR: robust04, encoded by SPARSEUP-v2",
+        "filename": "lucene-inverted.beir-v1.0.0-robust04.sparseup-v2.20261209.0e6dd1.tar.gz",
+        "readme": "lucene/lucene-inverted.beir-v1.0.0-sparseup-v2.README.md",
+        "urls": [
+            "https://huggingface.co/datasets/castorini/prebuilt-indexes-beir/resolve/e3a4397c6a6495a9d2ec99a6a9a27cd85e0e2b5d/lucene-inverted/sparseup-v2/lucene-inverted.beir-v1.0.0-robust04.sparseup-v2.20261209.0e6dd1.tar.gz"
+        ],
+        "md5": "a08fdabc8ff5d9da175e3946475f44fe",
+        "size": 441342798,
+        "documents": 528155,
+        "total_terms": 4978801196,
+        "unique_terms": 30164
+    },
+    {
+        "name": "beir-v1.0.0-signal1m.sparseup-v2",
+        "type": "impact",
+        "corpus": "BEIR: signal1m",
+        "corpus_index": "beir-v1.0.0-signal1m.flat",
+        "description": "Anserini Lucene impact index of BEIR: signal1m, encoded by SPARSEUP-v2",
+        "filename": "lucene-inverted.beir-v1.0.0-signal1m.sparseup-v2.20261209.0e6dd1.tar.gz",
+        "readme": "lucene/lucene-inverted.beir-v1.0.0-sparseup-v2.README.md",
+        "urls": [
+            "https://huggingface.co/datasets/castorini/prebuilt-indexes-beir/resolve/e3a4397c6a6495a9d2ec99a6a9a27cd85e0e2b5d/lucene-inverted/sparseup-v2/lucene-inverted.beir-v1.0.0-signal1m.sparseup-v2.20261209.0e6dd1.tar.gz"
+        ],
+        "md5": "4e29cb0ea7f4e3e10c9a4a32f8f11967",
+        "size": 813258273,
+        "documents": 2866316,
+        "total_terms": 8054856665,
+        "unique_terms": 30744
+    },
+    {
+        "name": "beir-v1.0.0-trec-news.sparseup-v2",
+        "type": "impact",
+        "corpus": "BEIR: trec-news",
+        "corpus_index": "beir-v1.0.0-trec-news.flat",
+        "description": "Anserini Lucene impact index of BEIR: trec-news, encoded by SPARSEUP-v2",
+        "filename": "lucene-inverted.beir-v1.0.0-trec-news.sparseup-v2.20261209.0e6dd1.tar.gz",
+        "readme": "lucene/lucene-inverted.beir-v1.0.0-sparseup-v2.README.md",
+        "urls": [
+            "https://huggingface.co/datasets/castorini/prebuilt-indexes-beir/resolve/e3a4397c6a6495a9d2ec99a6a9a27cd85e0e2b5d/lucene-inverted/sparseup-v2/lucene-inverted.beir-v1.0.0-trec-news.sparseup-v2.20261209.0e6dd1.tar.gz"
+        ],
+        "md5": "6681c60af2e93c48251409c818272dab",
+        "size": 535832154,
+        "documents": 594977,
+        "total_terms": 5597463434,
+        "unique_terms": 30548
     }
 ]

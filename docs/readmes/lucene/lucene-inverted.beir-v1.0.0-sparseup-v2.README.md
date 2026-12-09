@@ -33,11 +33,12 @@ md5sum -c MD5SUMS
 
 ## Scope
 
-This release covers **25 BEIR subcollections**: 13 standalone collections and 12 CQADupStack subsets. BioASQ, Robust04, Signal-1M, and TREC-News are not included. The [MS MARCO V1 Passage index](https://huggingface.co/datasets/castorini/prebuilt-indexes-msmarco-v1/tree/7c4452e7c02cc0c76ec6e0fd10729a14a937958c/passage/original/lucene-inverted/sparseup-v2) is hosted separately.
+This release covers **29 BEIR subcollections**: 17 standalone collections and 12 CQADupStack subsets. The [MS MARCO V1 Passage index](https://huggingface.co/datasets/castorini/prebuilt-indexes-msmarco-v1/tree/7c4452e7c02cc0c76ec6e0fd10729a14a937958c/passage/original/lucene-inverted/sparseup-v2) is hosted separately.
 
 | Collection               | Documents | Archive MiB |
 | ------------------------ | --------: | ----------: |
 | arguana                  |     8,674 |         4.8 |
+| bioasq                   | 14,914,603 |      6729.4 |
 | climate-fever            | 5,416,593 |      1465.7 |
 | cqadupstack-android      |    22,998 |         7.5 |
 | cqadupstack-english      |    40,221 |        13.0 |
@@ -58,12 +59,15 @@ This release covers **25 BEIR subcollections**: 13 standalone collections and 12
 | nfcorpus                 |     3,633 |         2.0 |
 | nq                       | 2,681,468 |      1243.9 |
 | quora                    |   522,931 |        78.0 |
+| robust04                 |   528,155 |       420.9 |
 | scidocs                  |    25,657 |        14.3 |
 | scifact                  |     5,183 |         2.8 |
+| signal1m                 | 2,866,316 |       775.6 |
 | trec-covid               |   171,332 |        76.2 |
+| trec-news                |   594,977 |       511.0 |
 | webis-touche2020         |   382,545 |       178.5 |
 
 ## Original source
 
-- [BEIR archive documentation](https://huggingface.co/datasets/castorini/prebuilt-indexes-beir/blob/0082aa027775e6263611051b007ca323caf1bbea/lucene-inverted/sparseup-v2/README.md)
+- [BEIR archive documentation](https://huggingface.co/datasets/castorini/prebuilt-indexes-beir/blob/e3a4397c6a6495a9d2ec99a6a9a27cd85e0e2b5d/lucene-inverted/sparseup-v2/README.md)
 - [MS MARCO V1 Passage archive documentation](https://huggingface.co/datasets/castorini/prebuilt-indexes-msmarco-v1/blob/7c4452e7c02cc0c76ec6e0fd10729a14a937958c/passage/original/lucene-inverted/sparseup-v2/README.md)
