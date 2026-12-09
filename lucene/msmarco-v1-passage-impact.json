@@ -287,5 +287,22 @@
         "documents": 8841823,
         "total_terms": 19395719605,
         "unique_terms": 32739
+    },
+    {
+        "name": "msmarco-v1-passage.sparseup-v2",
+        "type": "impact",
+        "corpus": "MS MARCO V1 Passage",
+        "corpus_index": "msmarco-v1-passage",
+        "description": "Anserini Lucene impact index of MS MARCO V1 Passage, encoded by SPARSEUP-v2",
+        "filename": "lucene-inverted.msmarco-v1-passage.sparseup-v2.20261209.0e6dd1.tar.gz",
+        "readme": "lucene/lucene-inverted.beir-v1.0.0-sparseup-v2.README.md",
+        "urls": [
+            "https://huggingface.co/datasets/castorini/prebuilt-indexes-msmarco-v1/resolve/7c4452e7c02cc0c76ec6e0fd10729a14a937958c/passage/original/lucene-inverted/sparseup-v2/lucene-inverted.msmarco-v1-passage.sparseup-v2.20261209.0e6dd1.tar.gz"
+        ],
+        "md5": "558e8b1611f34fe13dc32babf486ec64",
+        "size": 2914444977,
+        "documents": 8841823,
+        "total_terms": 28497406885,
+        "unique_terms": 31083
     }
 ]
