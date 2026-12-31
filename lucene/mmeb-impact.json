@@ -7,7 +7,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "fa0dbb8ee575deb0be9acbfb96176f06",
     "size": 3984109,
@@ -23,7 +23,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "b0cba7fcf04d5f7cba09b5eb0fa26404",
     "size": 379384,
@@ -39,7 +39,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "8928bf50088d24a0353ade6b271598f5",
     "size": 852338,
@@ -55,7 +55,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "351ff7ff854eaa89ca3a17bdd5ec5422",
     "size": 412490,
@@ -71,7 +71,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "3a2ff4cbb8ccf1c3dc2a92e894a782c4",
     "size": 276236,
@@ -87,7 +87,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "4c3376f683e9cff0f719cbe5b08fe17d",
     "size": 1066491,
@@ -103,7 +103,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "2b23e032298030ce6cfdcf0718245d71",
     "size": 1065765,
@@ -119,7 +119,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "16b5ac3f7ddaadef96cbb6b7762e6006",
     "size": 445656,
@@ -135,7 +135,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "fb929de560f85e4500078209eac3d5d0",
     "size": 830181,
@@ -151,7 +151,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "83f58980548a554c99292a62d808f1b0",
     "size": 748899,
@@ -167,7 +167,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "badb52271338965f47f9339aca4830d2",
     "size": 699690,
@@ -183,7 +183,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "1078ed1ff7cbde8bdf9c306c181435ab",
     "size": 681829,
@@ -199,7 +199,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "f4583011a81b1696c577e7ea1a868391",
     "size": 770858,
@@ -215,7 +215,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "11b364dbcc94d7306cdb75407362eaa1",
     "size": 80378,
@@ -231,7 +231,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "ea7b69aeec779cd6d72d6c0e2ac4d085",
     "size": 165585,
@@ -247,7 +247,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "131baabdfe793928dc79caadac2dfa5c",
     "size": 3649755,
@@ -263,7 +263,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "67e10032c35ba75f5d0734e1f1c2f9ba",
     "size": 4923243,
@@ -279,7 +279,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "fa28906f93d18754dad1c75b69a795d5",
     "size": 293341,
@@ -295,7 +295,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "e33d3444136d20587533d56d48394e3b",
     "size": 406822,
@@ -311,7 +311,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "b690e8097ee9165827ad8e8ad1397a73",
     "size": 599669,
@@ -327,7 +327,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "ca9f1249743232e7edcf36fd06781753",
     "size": 4412834,
@@ -343,7 +343,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "57b340e9e4460b8bfa47d31f5be4f928",
     "size": 1022722,
@@ -359,7 +359,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "87dc500972d6cb49b2e7f7799b1694a0",
     "size": 9162179,
@@ -375,7 +375,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "ff01f9e07098d2e4606deafe57d3ba5d",
     "size": 758171,
@@ -391,7 +391,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "de4ebc6ec139f874888716dee678b339",
     "size": 1960690,
@@ -407,7 +407,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "1aab6ae65af73f2d800d849554b8f72a",
     "size": 865768,
@@ -423,7 +423,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "6aad7a2f56c3cbbe23c5fb6e27edff1d",
     "size": 614632,
@@ -439,7 +439,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "e3c3ba6d716340b4d0eea8e6f182e312",
     "size": 2422562,
@@ -455,7 +455,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "3b0d8d15c12c397532a28b357dd29b29",
     "size": 2421339,
@@ -471,7 +471,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "551ff89c65d61fbf3e893d2dd67c6ed1",
     "size": 917997,
@@ -487,7 +487,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "779c2969e2c0ed1ca334cb57c6dfa938",
     "size": 1952211,
@@ -503,7 +503,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "65422b522e85e66be561b9990ca8e8ee",
     "size": 1665757,
@@ -519,7 +519,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "3012a7aeae512f30aadaef87c88e2053",
     "size": 1593803,
@@ -535,7 +535,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "159d143f2b62176412308d9d27eafa40",
     "size": 1523697,
@@ -551,7 +551,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "7e727fedae06637b9cea1f839216308e",
     "size": 1752959,
@@ -567,7 +567,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "804faf81b065a71fad10f6c0e09f9f8d",
     "size": 174676,
@@ -583,7 +583,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "3b20bd6a58fee2d904dac0f02504e88a",
     "size": 372375,
@@ -599,7 +599,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "088889a5a538ea179b3e3ef8a5ad0592",
     "size": 8199430,
@@ -615,7 +615,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "b4762e2a047b4216c68cdc2d14a888fa",
     "size": 10020329,
@@ -631,7 +631,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "b74a1b06b804b455bcb796e5b58daf89",
     "size": 571307,
@@ -647,7 +647,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "9cfcb97414f59a3a6ee2e68939aaf20c",
     "size": 827263,
@@ -663,7 +663,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "b26db61980dd7bb183ace11c6f9cf42f",
     "size": 1270318,
@@ -679,7 +679,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "9b36cdfa94a95cf93a3e52201849d6a6",
     "size": 9006198,
@@ -695,7 +695,7 @@
     "filename": "lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
     "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/6e847acdd10fae4fcf070506d55c74e62c25cc3b/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
     "md5": "8d707fb84807b2b760da567853378a71",
     "size": 2109157,
