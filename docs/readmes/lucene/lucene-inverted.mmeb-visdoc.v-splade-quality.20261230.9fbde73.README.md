@@ -7,7 +7,7 @@ Terms use the format `t<vocabulary-ID>`. Positive weights are multiplied by 100,
 ```bash
 #!/bin/bash
 
-ENCODE_DIR="/path/to/mmeb-visdoc/vsplade-quality"
+ENCODE_DIR="/path/to/mmeb-visdoc/v-splade-quality"
 INDEX_DIR="indexes"
 COMMIT_HASH="9fbde73"
 DATE="20261230"
@@ -19,7 +19,7 @@ for input in "${ENCODE_DIR}"/*/; do
   python -m pyserini.index.lucene \
     --collection JsonVectorCollection \
     --input "${input}" \
-    --index "${INDEX_DIR}/lucene-inverted.mmeb-visdoc-${dataset}.vsplade-quality.${DATE}.${COMMIT_HASH}" \
+    --index "${INDEX_DIR}/lucene-inverted.mmeb-visdoc-${dataset}.v-splade-quality.${DATE}.${COMMIT_HASH}" \
     --generator DefaultLuceneDocumentGenerator \
     --threads 16 \
     --impact \
