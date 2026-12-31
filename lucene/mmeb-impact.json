@@ -4,13 +4,13 @@
     "type": "impact",
     "corpus": "MMEB: MMLongBench-page",
     "description": "Lucene impact index of mmeb-visdoc-MMLongBench-page encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "560fed8fdbe51978594f56b1004515d9",
-    "size": 4040632,
+    "md5": "fa0dbb8ee575deb0be9acbfb96176f06",
+    "size": 3984109,
     "documents": 6492,
     "total_terms": 93483153,
     "unique_terms": 33513
@@ -20,13 +20,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_arxivqa",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_arxivqa encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "71ab726a7594f726cfab6abc0aae0860",
-    "size": 379300,
+    "md5": "b0cba7fcf04d5f7cba09b5eb0fa26404",
+    "size": 379384,
     "documents": 500,
     "total_terms": 6775950,
     "unique_terms": 20389
@@ -36,13 +36,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_biomedical_lectures_v2_multilingual",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "55adac1bfc23a3cce4aa80059fd483cf",
-    "size": 856035,
+    "md5": "8928bf50088d24a0353ade6b271598f5",
+    "size": 852338,
     "documents": 1016,
     "total_terms": 16267613,
     "unique_terms": 24320
@@ -52,13 +52,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_docvqa",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_docvqa encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "7350011b960e29d9023c876fcb7cef50",
-    "size": 413346,
+    "md5": "351ff7ff854eaa89ca3a17bdd5ec5422",
+    "size": 412490,
     "documents": 500,
     "total_terms": 7191471,
     "unique_terms": 23347
@@ -68,13 +68,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_economics_reports_v2_multilingual",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "2181eceb59b7141fa46abbe9a791f00b",
-    "size": 277468,
+    "md5": "3a2ff4cbb8ccf1c3dc2a92e894a782c4",
+    "size": 276236,
     "documents": 452,
     "total_terms": 5782340,
     "unique_terms": 13754
@@ -84,13 +84,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_esg_reports_human_labeled_v2",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2 encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "3843e6253fdc7e61db9bd4564bba0eff",
-    "size": 1069418,
+    "md5": "4c3376f683e9cff0f719cbe5b08fe17d",
+    "size": 1066491,
     "documents": 1538,
     "total_terms": 24885057,
     "unique_terms": 23546
@@ -100,13 +100,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_esg_reports_v2_multilingual",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "879c01350604b5ce24d834d56d9f0376",
-    "size": 1069100,
+    "md5": "2b23e032298030ce6cfdcf0718245d71",
+    "size": 1065765,
     "documents": 1538,
     "total_terms": 24885270,
     "unique_terms": 23613
@@ -116,13 +116,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_infovqa",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_infovqa encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "5c9e5a4fcfb63f2fae0d47d69bcb88b5",
-    "size": 446236,
+    "md5": "16b5ac3f7ddaadef96cbb6b7762e6006",
+    "size": 445656,
     "documents": 500,
     "total_terms": 8325686,
     "unique_terms": 23735
@@ -132,13 +132,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_shiftproject",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_shiftproject encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "f7d54500be2eb2292febd1aa600a447a",
-    "size": 828226,
+    "md5": "fb929de560f85e4500078209eac3d5d0",
+    "size": 830181,
     "documents": 999,
     "total_terms": 16507778,
     "unique_terms": 20666
@@ -148,13 +148,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_syntheticDocQA_artificial_intelligence",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "34ac6869327ed4e72dd6a16046c3c527",
-    "size": 746394,
+    "md5": "83f58980548a554c99292a62d808f1b0",
+    "size": 748899,
     "documents": 968,
     "total_terms": 14354809,
     "unique_terms": 26570
@@ -164,13 +164,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_syntheticDocQA_energy",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_syntheticDocQA_energy encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "9bf1d7274671a89887ec667aac96981d",
-    "size": 696977,
+    "md5": "badb52271338965f47f9339aca4830d2",
+    "size": 699690,
     "documents": 975,
     "total_terms": 14053009,
     "unique_terms": 24405
@@ -180,13 +180,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_syntheticDocQA_government_reports",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "40984de39fee9ecf999004582f7257ad",
-    "size": 680228,
+    "md5": "1078ed1ff7cbde8bdf9c306c181435ab",
+    "size": 681829,
     "documents": 972,
     "total_terms": 14020931,
     "unique_terms": 23284
@@ -196,13 +196,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_syntheticDocQA_healthcare_industry",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "59b35574cb9224a0bd3990b1c01c0fa3",
-    "size": 769286,
+    "md5": "f4583011a81b1696c577e7ea1a868391",
+    "size": 770858,
     "documents": 963,
     "total_terms": 15006117,
     "unique_terms": 26414
@@ -212,13 +212,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_tabfquad",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_tabfquad encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "64f71d056c50f6e0e0e7904938d9d647",
-    "size": 80678,
+    "md5": "11b364dbcc94d7306cdb75407362eaa1",
+    "size": 80378,
     "documents": 70,
     "total_terms": 959965,
     "unique_terms": 9462
@@ -228,13 +228,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_tatdqa",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_tatdqa encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "2b1c3f1e6285eba5cba26172636a0fc5",
-    "size": 165748,
+    "md5": "ea7b69aeec779cd6d72d6c0e2ac4d085",
+    "size": 165585,
     "documents": 271,
     "total_terms": 3141514,
     "unique_terms": 11046
@@ -244,13 +244,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoSeek-page",
     "description": "Lucene impact index of mmeb-visdoc-ViDoSeek-page encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "ccff41a30758e4a8491d09c3780b1ad9",
-    "size": 3661910,
+    "md5": "131baabdfe793928dc79caadac2dfa5c",
+    "size": 3649755,
     "documents": 5349,
     "total_terms": 80631692,
     "unique_terms": 33970
@@ -260,13 +260,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_ArxivQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_ArxivQA encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "eeef5ea04367f144a41c5b3e75054c58",
-    "size": 4953909,
+    "md5": "67e10032c35ba75f5d0734e1f1c2f9ba",
+    "size": 4923243,
     "documents": 8066,
     "total_terms": 109930201,
     "unique_terms": 33404
@@ -276,13 +276,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_ChartQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_ChartQA encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "e8a9a48530e8908a16b544b8338e5283",
-    "size": 295537,
+    "md5": "fa28906f93d18754dad1c75b69a795d5",
+    "size": 293341,
     "documents": 500,
     "total_terms": 5273842,
     "unique_terms": 18116
@@ -292,13 +292,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_InfoVQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_InfoVQA encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "51d7c542e309456f1df8c90fd1e42729",
-    "size": 407373,
+    "md5": "e33d3444136d20587533d56d48394e3b",
+    "size": 406822,
     "documents": 459,
     "total_terms": 7492341,
     "unique_terms": 22857
@@ -308,13 +308,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_MP-DocVQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_MP-DocVQA encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "cab87bc515811cd965cc2cac67ee1a78",
-    "size": 601566,
+    "md5": "b690e8097ee9165827ad8e8ad1397a73",
+    "size": 599669,
     "documents": 741,
     "total_terms": 10932696,
     "unique_terms": 25645
@@ -324,13 +324,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_PlotQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_PlotQA encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "e8f7eaa82b0b3111905917b40535121c",
-    "size": 4427970,
+    "md5": "ca9f1249743232e7edcf36fd06781753",
+    "size": 4412834,
     "documents": 9593,
     "total_terms": 110209657,
     "unique_terms": 22221
@@ -340,13 +340,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_SlideVQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_SlideVQA encoded with V-SPLADE Efficient.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-efficient.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-efficient.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-efficient.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-efficient/lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-efficient.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "445e14dec151a966ae8cce803313abd0",
-    "size": 1023407,
+    "md5": "57b340e9e4460b8bfa47d31f5be4f928",
+    "size": 1022722,
     "documents": 1284,
     "total_terms": 18292149,
     "unique_terms": 29821
@@ -356,13 +356,13 @@
     "type": "impact",
     "corpus": "MMEB: MMLongBench-page",
     "description": "Lucene impact index of mmeb-visdoc-MMLongBench-page encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-MMLongBench-page.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "93c9e91da048e6b075ad564aea01d6e0",
-    "size": 9288258,
+    "md5": "87dc500972d6cb49b2e7f7799b1694a0",
+    "size": 9162179,
     "documents": 6492,
     "total_terms": 233261845,
     "unique_terms": 40271
@@ -372,13 +372,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_arxivqa",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_arxivqa encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_arxivqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "02bd238faf4effcdcb500758771fdd62",
-    "size": 758443,
+    "md5": "ff01f9e07098d2e4606deafe57d3ba5d",
+    "size": 758171,
     "documents": 500,
     "total_terms": 16508139,
     "unique_terms": 29540
@@ -388,13 +388,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_biomedical_lectures_v2_multilingual",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_biomedical_lectures_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "554e2cf330548a9e370528bce6ff2575",
-    "size": 1972873,
+    "md5": "de4ebc6ec139f874888716dee678b339",
+    "size": 1960690,
     "documents": 1016,
     "total_terms": 42629884,
     "unique_terms": 33651
@@ -404,13 +404,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_docvqa",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_docvqa encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_docvqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "1b46af8bf19d6cfa2d25f08e0672efac",
-    "size": 865893,
+    "md5": "1aab6ae65af73f2d800d849554b8f72a",
+    "size": 865768,
     "documents": 500,
     "total_terms": 17268366,
     "unique_terms": 32486
@@ -420,13 +420,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_economics_reports_v2_multilingual",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_economics_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "d5a0df0e2df4ab04c7f4ef47325edee7",
-    "size": 618265,
+    "md5": "6aad7a2f56c3cbbe23c5fb6e27edff1d",
+    "size": 614632,
     "documents": 452,
     "total_terms": 14426683,
     "unique_terms": 23166
@@ -436,13 +436,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_esg_reports_human_labeled_v2",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2 encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_human_labeled_v2.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "e71fcfe7539bcdc1daf0167603a4b6c8",
-    "size": 2432536,
+    "md5": "e3c3ba6d716340b4d0eea8e6f182e312",
+    "size": 2422562,
     "documents": 1538,
     "total_terms": 61677516,
     "unique_terms": 32949
@@ -452,13 +452,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_esg_reports_v2_multilingual",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_esg_reports_v2_multilingual.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "e854f69b42af0e8bc82ea17323e050eb",
-    "size": 2433413,
+    "md5": "3b0d8d15c12c397532a28b357dd29b29",
+    "size": 2421339,
     "documents": 1538,
     "total_terms": 61696487,
     "unique_terms": 32967
@@ -468,13 +468,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_infovqa",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_infovqa encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_infovqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "76c70fff09ecd7873c0d167403c34639",
-    "size": 917484,
+    "md5": "551ff89c65d61fbf3e893d2dd67c6ed1",
+    "size": 917997,
     "documents": 500,
     "total_terms": 19520079,
     "unique_terms": 33031
@@ -484,13 +484,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_shiftproject",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_shiftproject encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_shiftproject.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "40fb1647405344e6685993b5eff05bcf",
-    "size": 1948630,
+    "md5": "779c2969e2c0ed1ca334cb57c6dfa938",
+    "size": 1952211,
     "documents": 999,
     "total_terms": 43893841,
     "unique_terms": 30322
@@ -500,13 +500,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_syntheticDocQA_artificial_intelligence",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_artificial_intelligence.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "159d83fdcd98ca159dea1e2fc622b2c6",
-    "size": 1654566,
+    "md5": "65422b522e85e66be561b9990ca8e8ee",
+    "size": 1665757,
     "documents": 968,
     "total_terms": 36449488,
     "unique_terms": 35156
@@ -516,13 +516,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_syntheticDocQA_energy",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_syntheticDocQA_energy encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_energy.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "bc40deffecf553255844a255950d407e",
-    "size": 1581314,
+    "md5": "3012a7aeae512f30aadaef87c88e2053",
+    "size": 1593803,
     "documents": 975,
     "total_terms": 35785251,
     "unique_terms": 33435
@@ -532,13 +532,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_syntheticDocQA_government_reports",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_government_reports.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "f6f025266bca1c3a7910ddd235b58968",
-    "size": 1509678,
+    "md5": "159d143f2b62176412308d9d27eafa40",
+    "size": 1523697,
     "documents": 972,
     "total_terms": 34862041,
     "unique_terms": 32456
@@ -548,13 +548,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_syntheticDocQA_healthcare_industry",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_syntheticDocQA_healthcare_industry.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "0d2254b0309b61b9eb99e4f04fddd486",
-    "size": 1739368,
+    "md5": "7e727fedae06637b9cea1f839216308e",
+    "size": 1752959,
     "documents": 963,
     "total_terms": 38602642,
     "unique_terms": 35232
@@ -564,13 +564,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_tabfquad",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_tabfquad encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_tabfquad.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "d00f2e0265bc775d7a5bca349ebfd7b3",
-    "size": 175327,
+    "md5": "804faf81b065a71fad10f6c0e09f9f8d",
+    "size": 174676,
     "documents": 70,
     "total_terms": 2610086,
     "unique_terms": 18355
@@ -580,13 +580,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoRe_tatdqa",
     "description": "Lucene impact index of mmeb-visdoc-ViDoRe_tatdqa encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoRe_tatdqa.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "dd90880f93b838a04eb81cd244735f79",
-    "size": 372199,
+    "md5": "3b20bd6a58fee2d904dac0f02504e88a",
+    "size": 372375,
     "documents": 271,
     "total_terms": 7776338,
     "unique_terms": 20222
@@ -596,13 +596,13 @@
     "type": "impact",
     "corpus": "MMEB: ViDoSeek-page",
     "description": "Lucene impact index of mmeb-visdoc-ViDoSeek-page encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-ViDoSeek-page.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "b67383fa97989effa3370cc4e061cff4",
-    "size": 8234139,
+    "md5": "088889a5a538ea179b3e3ef8a5ad0592",
+    "size": 8199430,
     "documents": 5349,
     "total_terms": 200337139,
     "unique_terms": 40542
@@ -612,13 +612,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_ArxivQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_ArxivQA encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_ArxivQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "8feb0ddc410a400f289bb011cac7c612",
-    "size": 10122238,
+    "md5": "b4762e2a047b4216c68cdc2d14a888fa",
+    "size": 10020329,
     "documents": 8066,
     "total_terms": 267636836,
     "unique_terms": 39990
@@ -628,13 +628,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_ChartQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_ChartQA encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_ChartQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "c77d348cb4af9c96d56b08aaf0cbb4ff",
-    "size": 574622,
+    "md5": "b74a1b06b804b455bcb796e5b58daf89",
+    "size": 571307,
     "documents": 500,
     "total_terms": 11784012,
     "unique_terms": 27548
@@ -644,13 +644,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_InfoVQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_InfoVQA encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_InfoVQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "2be6a821effb771165bf07100d949230",
-    "size": 827950,
+    "md5": "9cfcb97414f59a3a6ee2e68939aaf20c",
+    "size": 827263,
     "documents": 459,
     "total_terms": 17436128,
     "unique_terms": 32206
@@ -660,13 +660,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_MP-DocVQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_MP-DocVQA encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_MP-DocVQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "f3ae29c6f2c27a03fc26e15b42773d8a",
-    "size": 1269925,
+    "md5": "b26db61980dd7bb183ace11c6f9cf42f",
+    "size": 1270318,
     "documents": 741,
     "total_terms": 26481780,
     "unique_terms": 34217
@@ -676,13 +676,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_PlotQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_PlotQA encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_PlotQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "a8488bceaa2ce81e5179c8fd8001b002",
-    "size": 9090092,
+    "md5": "9b36cdfa94a95cf93a3e52201849d6a6",
+    "size": 9006198,
     "documents": 9593,
     "total_terms": 256612216,
     "unique_terms": 30513
@@ -692,13 +692,13 @@
     "type": "impact",
     "corpus": "MMEB: VisRAG_SlideVQA",
     "description": "Lucene impact index of mmeb-visdoc-VisRAG_SlideVQA encoded with V-SPLADE Quality.",
-    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-quality.20261230.9fbde73.tar.gz",
-    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261230.9fbde73.README.md",
+    "filename": "lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-quality.20261231.0e6dd1b.tar.gz",
+    "readme": "lucene/lucene-inverted.mmeb-visdoc.v-splade-quality.20261231.0e6dd1b.README.md",
     "urls": [
-      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-quality.20261230.9fbde73.tar.gz"
+      "https://huggingface.co/datasets/castorini/prebuilt-indexes-mmeb/resolve/main/lucene-inverted/v-splade-quality/lucene-inverted.mmeb-visdoc-VisRAG_SlideVQA.v-splade-quality.20261231.0e6dd1b.tar.gz"
     ],
-    "md5": "882fe6808bff25951c956bd05fd3a74a",
-    "size": 2107109,
+    "md5": "8d707fb84807b2b760da567853378a71",
+    "size": 2109157,
     "documents": 1284,
     "total_terms": 44494612,
     "unique_terms": 37427
